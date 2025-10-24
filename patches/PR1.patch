@@ -1,0 +1,24 @@
+diff --git i/configure w/configure
+index 33f5d89..3988199 100755
+--- i/configure
++++ w/configure
+@@ -6886,6 +6886,10 @@ aix[4-9]*)
+   lt_cv_deplibs_check_method=pass_all
+   ;;
+ 
++*openedition*)
++  lt_cv_deplibs_check_method=pass_all
++  ;;
++
+ beos*)
+   lt_cv_deplibs_check_method=pass_all
+   ;;
+@@ -21027,7 +21031,7 @@ printf "%s\n" "yes" >&6; }
+ fi
+ NEEDED="xau >= 0.99.2"
+ case $host_os in
+-linux*|darwin*|solaris*|dragonfly*|freebsd*|netbsd*) ;;
++linux*|darwin*|solaris*|dragonfly*|freebsd*|netbsd*|*openedition*) ;;
+      *) NEEDED="$NEEDED pthread-stubs" ;;
+ esac
+ 
